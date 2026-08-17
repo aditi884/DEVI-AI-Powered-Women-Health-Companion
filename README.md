@@ -72,11 +72,15 @@ cp .env.example .env
 
 ```
 PORT=5000
-DATABASE_URL=postgresql://username:password@localhost:5432/devi
+
+DATABASE_URL=postgresql://postgres:************@localhost:5432/devi
+
 JWT_SECRET=replace-with-a-long-random-string
-LLM_API_KEY=your-provider-api-key
-LLM_API_URL=https://api.openai.com/v1/chat/completions
-LLM_MODEL=gpt-4o-mini
+
+LLM_API_KEY=YOUR_API_KEY_HERE
+LLM_API_URL=https://generativelanguage.googleapis.com/v1beta/openai/chat/completions
+LLM_MODEL=gemini-3.6-flash
+
 PYTHON_SERVICE_URL=http://localhost:5001
 ```
 
