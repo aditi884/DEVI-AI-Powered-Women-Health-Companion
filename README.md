@@ -21,7 +21,7 @@ substitute for professional medical care.
 - Daily check-ins (mood, energy, pain, sleep, water, symptoms) with full CRUD
 - A Python microservice that calculates an explainable daily wellness score
 - Wellness guidance across food, movement, daily balance, and Ayurveda-inspired ideas
-- DEVI AI chatbot, backed by an OpenAI-compatible LLM API, with suggested prompts and
+- DEVI AI chatbot, backed by a Gemini-compatible LLM API, with suggested prompts and
   persisted chat history
 - Editable profile page with account deletion
 
@@ -30,7 +30,7 @@ substitute for professional medical care.
 - **Frontend:** HTML5, CSS3, vanilla JavaScript, the Fetch API
 - **Backend:** Node.js, Express.js, PostgreSQL, JWT, bcryptjs, dotenv, CORS
 - **Calculation service:** Python 3 + Flask (wellness score)
-- **AI:** any OpenAI-compatible chat completion API, called only from the backend
+- **AI:** any Gemini-compatible chat completion API, called only from the backend
 
 ## Project structure
 
