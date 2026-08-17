@@ -1,1 +1,0 @@
-# DEVI-AI-Powered-Women-Health-Companion
